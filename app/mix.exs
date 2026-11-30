@@ -112,7 +112,7 @@ defmodule Bbh.MixProject do
       {:gen_smtp, "~> 1.2"},
       {:image, "~> 0.72"},
       {:nimble_totp, "~> 1.0"},
-      {:eqrcode, "~> 0.2"},
+      {:eqrcode, "~> 0.3"},
       {:web_push_elixir, "~> 0.4"},
       {:oban, "~> 2.23"},
       {:mdex, "~> 0.14"},
