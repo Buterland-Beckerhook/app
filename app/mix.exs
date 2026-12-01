@@ -115,7 +115,7 @@ defmodule Bbh.MixProject do
       {:eqrcode, "~> 0.3"},
       {:web_push_elixir, "~> 0.4"},
       {:oban, "~> 2.23"},
-      {:mdex, "~> 0.14"},
+      {:mdex, "~> 0.15"},
       {:req, "~> 0.7"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 1.0"},
