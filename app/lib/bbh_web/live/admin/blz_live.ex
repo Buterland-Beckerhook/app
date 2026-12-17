@@ -143,8 +143,7 @@ defmodule BbhWeb.Admin.BlzLive do
           <.link href={Blz.download_page()} target="_blank" rel="noopener" class="link">
             Download-Seite der Bundesbank
           </.link>
-          öffnen und die Bankleitzahlendatei als <strong>CSV</strong>
-          (nicht gepackt) herunterladen.
+          öffnen und die Bankleitzahlendatei als <strong>CSV</strong> (nicht gepackt) herunterladen.
         </li>
         <li>Die Datei hier hochladen – die Änderungen erscheinen als Vorschau.</li>
         <li>Vorschau prüfen und übernehmen.</li>

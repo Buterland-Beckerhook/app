@@ -9,7 +9,7 @@ removed. Built into its own bundle by the `bbh_map` esbuild profile.
 | --- | --- | --- | --- | --- |
 | `maplibre-gl.mjs`, `maplibre-gl-worker.mjs`, `maplibre-gl.css` | `maplibre-gl` | 6.15.0 | BSD-3-Clause (`LICENSE-maplibre-gl.txt`) | `dist/` |
 | `pmtiles.mjs` | `pmtiles` | 4.5.0 | BSD-3-Clause | `dist/esm/index.js` |
-| `fflate.mjs` | `fflate` (dependency of `pmtiles`) | 0.8.3 | MIT | `esm/browser.js` |
+| `fflate.mjs` | `fflate` (dependency of `pmtiles`) | 0.8.4 | MIT | `esm/browser.js` |
 | `basemaps.mjs` | `@protomaps/basemaps` | 5.7.2 | BSD-3-Clause | `dist/esm/index.js` |
 
 `pmtiles.mjs` imports the bare specifier `fflate`; the esbuild profile aliases it to
