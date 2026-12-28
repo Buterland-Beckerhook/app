@@ -6,7 +6,7 @@
 # a separate compose project, so their named volumes never collide.
 services:
   postgres:
-    image: postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d
+    image: postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
@@ -49,7 +49,7 @@ services:
   # so the import talks the real protocol. `make mail-samples` drops sample mails into
   # INBOX; the poller (every two minutes) files them. Login: any user, USER_PASSWORD.
   dovecot:
-    image: dovecot/dovecot:2.4.5@sha256:2564985c2ab4ed7e6390256ce6ecbe771c9a346241bc9e56f7d10585c7b51aa4
+    image: dovecot/dovecot:2.4.5@sha256:9d18926dae1304cc7daff288c62bb85dbb438375bfa52ee025c47d6eed1863bd
     restart: unless-stopped
     environment:
       USER_PASSWORD: postfach
